@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>1939 Register Forensics (Pages 11 &amp; 12) — Shelwick Preece Study</title>
+  <meta name="description" content="Digital contrast restoration of archival binding tape on 1939 Register Pages 11 and 12 (TNA R39/5157/5157E) and schedule-by-schedule walking route reconstruction.">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="./index.html" class="brand">
+        <span class="brand-kicker">Herefordshire Family History</span>
+        <span class="brand-title">The Preece Family of Shelwick</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="./index.html">Locations &amp; Maps</a>
+        <a href="./register-1939.html" class="active">1939 Register Forensics</a>
+        <a href="./cricket-1933.html">1933 Cricket Photo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="hero-badge">Enumeration District OGGF &middot; Hereford R.D. 337-2</span>
+      <h1>Reading Beneath the Binding Tape (Pages 11 &amp; 12)</h1>
+      <p>
+        On the original National Archives scans, opaque white binding repair tape covers the left edge of the <em>Address</em> column, hiding almost every house name. Using per-column luminance normalization and 2D background subtraction in the red/green ink-absorption channels, every veiled house name becomes legible.
+      </p>
+    </section>
+
+    <!-- Interactive Slider: Page 12 -->
+    <section class="card">
+      <span class="tag tag-red">Page 12 Interactive Wipe &middot; Schedules 133&ndash;145</span>
+      <h2>Drag Across Page 12 to Remove the Binding Tape</h2>
+      <p style="margin-top:0;font-size:14.5px;color:var(--ink-muted);">
+        Slide the yellow bar left or right with your finger (or use the slider below) to reveal <em>Fairleigh</em> (<code>133</code>), <em>The Close</em> (<code>134</code>), <em>Green Farm</em> (<code>135</code>), <em>Court Farm</em> (<code>139</code>), <em>Bridge Villa</em> (<code>140</code>), <em>Merton Bungalow</em> (<code>141</code>), <em>&lsquo;Wyoming&rsquo;</em> (<code>142</code>), and <em>Oaklands</em> (<code>143&ndash;144</code>).
+      </p>
+
+      <div class="compare-wrap" data-compare data-range="range-p12">
+        <img src="./assets/p12_strip_raw.jpg" alt="Original Page 12 address column veiled by archival tape">
+        <div class="compare-after">
+          <img src="./assets/p12_strip_restored.jpg" alt="Digitally restored Page 12 address column showing hidden house names">
+        </div>
+        <div class="compare-divider"></div>
+        <div class="compare-handle">&harr;</div>
+        <span class="compare-badge left">Original Scan</span>
+        <span class="compare-badge right">De-Veiled Ink</span>
+      </div>
+      <div class="slider-control">
+        <span>Original</span>
+        <input type="range" id="range-p12" min="2" max="98" value="45" aria-label="Page 12 comparison slider">
+        <span>De-Veiled</span>
+      </div>
+
+      <figure class="media-fig">
+        <img src="./assets/deveiled_addresses_012.png" alt="Page 12 side-by-side comparison and line-by-line address transcript (Schedules 133 to 145)" data-zoomable loading="lazy">
+        <figcaption>
+          <span>Full Page 12 side-by-side restoration &amp; callouts</span>
+          <span class="zoom-hint">Tap image to zoom</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Interactive Slider: Page 11 -->
+    <section class="card">
+      <span class="tag tag-teal">Page 11 Interactive Wipe &middot; Schedules 118&ndash;132</span>
+      <h2>How Page 11 Locked Down Schedule 137</h2>
+      <p style="margin-top:0;font-size:14.5px;color:var(--ink-muted);">
+        Before checking Page 11, one open question remained: had the enumerator already visited the western dwellings of Shelwick Green before <em>Fairleigh</em> (<code>133</code>)? De-veiling Page 11 proves they did&mdash;recording <em>Shelwick House Farm</em> (<code>129</code>), the adjacent western properties (<code>130&ndash;131</code>), and <em>Oakleigh</em> (<code>132</code>) on the way in.
+      </p>
+
+      <div class="callout red">
+        <strong>Deductive Proof for Schedule 137:</strong> Because every single pre-1939 dwelling in western and central Shelwick Green is accounted for across Schedules <code>129&ndash;135</code> and <code>139</code> (<em>Shelwick Court</em>), the three unnamed <em>Shelwick Green</em> cottages at <strong>Schedules 136, 137 (Edward H. Preece family), and 138</strong> can only be the <strong>three historic cottages at the eastern end of the lane</strong> (<code>SO 5302 4294</code> &ndash; <code>SO 5307 4292</code>, RCHME Monuments #15 &amp; #16). Moreover, whether numbered west-to-east or east-to-west, the middle entry (<strong>Schedule 137</strong>) corresponds to the middle cottage plot (today&rsquo;s <em>Whitehouse Cottage</em>, <code>SO 53044 42930</code>).
+      </div>
+
+      <div class="compare-wrap" data-compare data-range="range-p11">
+        <img src="./assets/p11_strip_raw.jpg" alt="Original Page 11 address column veiled by archival tape">
+        <div class="compare-after">
+          <img src="./assets/p11_strip_restored.jpg" alt="Digitally restored Page 11 address column showing Shelwick House Farm and Oakleigh">
+        </div>
+        <div class="compare-divider"></div>
+        <div class="compare-handle">&harr;</div>
+        <span class="compare-badge left">Original Scan</span>
+        <span class="compare-badge right">De-Veiled Ink</span>
+      </div>
+      <div class="slider-control">
+        <span>Original</span>
+        <input type="range" id="range-p11" min="2" max="98" value="45" aria-label="Page 11 comparison slider">
+        <span>De-Veiled</span>
+      </div>
+
+      <figure class="media-fig">
+        <img src="./assets/deveiled_addresses_011.png" alt="Page 11 side-by-side comparison and line-by-line address transcript (Schedules 118 to 132)" data-zoomable loading="lazy">
+        <figcaption>
+          <span>Full Page 11 side-by-side restoration &amp; callouts</span>
+          <span class="zoom-hint">Tap image to zoom</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Complete Walking Route Timeline (Mobile-friendly cards) -->
+    <section class="card">
+      <h2>Complete Enumerator Walking Sequence (Schedules 118&ndash;145)</h2>
+      <p style="margin-top:0;font-size:14.5px;color:var(--ink-muted);">
+        Filter the sequence below to inspect how the enumerator walked north from Holmer into Shelwick Green, out past Shelwick Court, and west over the railway bridge into Shelwick.
+      </p>
+      <div class="pill-bar" role="group" aria-label="Filter schedules">
+        <button type="button" class="pill active" data-filter="all">All (118&ndash;145)</button>
+        <button type="button" class="pill" data-filter="preece">Preece Households</button>
+        <button type="button" class="pill" data-filter="green">Shelwick Green Loop</button>
+        <button type="button" class="pill" data-filter="p11">Page 11 Only</button>
+      </div>
+
+      <div class="timeline">
+        <div class="t-item p11" data-tags="p11">
+          <div class="t-head"><span class="t-addr">Willow Cottage &amp; &lsquo;Coldwells&rsquo;, Holmer</span><span class="t-sched">Page 11 &middot; Scheds. 118&ndash;119</span></div>
+          <div class="t-occ">Sidney &amp; Nellie Southgate (118); Emely A., Gwendoline E. &amp; Marjorie G. Pye, Mary Hooper (119).</div>
+          <div class="t-note">Starting north along Coldwells Road from Holmer toward Shelwick.</div>
+        </div>
+
+        <div class="t-item p11" data-tags="p11">
+          <div class="t-head"><span class="t-addr">4&ndash;1 Bank Cottages &amp; Rose Garden Inn, Holmer</span><span class="t-sched">Page 11 &middot; Scheds. 120&ndash;123</span></div>
+          <div class="t-occ">Phillips (120), Tomkins (121), Bridges (122); John W. &amp; Florence D. Taylor, Innkeeper (123).</div>
+          <div class="t-note">On the Hereford&ndash;Sutton/Bodenham road (later known as The Rose Gardens / Secret Garden).</div>
+        </div>
+
+        <div class="t-item p11" data-tags="p11">
+          <div class="t-head"><span class="t-addr">Shelwick Nr Hereford &amp; The Dairy, Shelwick</span><span class="t-sched">Page 11 &middot; Scheds. 125&ndash;126</span></div>
+          <div class="t-occ">Thomas &amp; Rose Ratcliff, Percy Tanswell, Milk retailer (125); Frederick &amp; Gladys Tanswell, Dairy Farmer (126).</div>
+          <div class="t-note">Entering Shelwick around Shelwick Grange (`SO 5253 4256`), south of the Worcester railway bridge.</div>
+        </div>
+
+        <div class="t-item p11" data-tags="p11">
+          <div class="t-head"><span class="t-addr">Boyland Cottage &amp; Wayland Cottage, Shelwick</span><span class="t-sched">Page 11 &middot; Scheds. 127&ndash;128</span></div>
+          <div class="t-occ">Thomas &amp; Alice Morris, Railway checker (127); William H. &amp; Emily Goodyear, Ret. Loco Fitter (128).</div>
+          <div class="t-note">Approaching north along the C1125 Bodenham Road (compare modern <em>Byland House</em>, `HR1 3AW`).</div>
+        </div>
+
+        <div class="t-item p11" data-tags="p11 green">
+          <div class="t-head"><span class="t-addr">Shelwick House Farm</span><span class="t-sched">Page 11 &middot; Sched. 129</span></div>
+          <div class="t-occ">William E. Panniers (Farmer), Leila I. Harriss (+ 2 closed records).</div>
+          <div class="t-note">Turning east into Shelwick Green lane: <strong>Shelwick House</strong> (`SO 52770 42965`, south side, RCHME #12).</div>
+        </div>
+
+        <div class="t-item p11" data-tags="p11 green">
+          <div class="t-head"><span class="t-addr">[...d] Ho., Cottage &amp; Oakleigh, Shelwick</span><span class="t-sched">Page 11 &middot; Scheds. 130&ndash;132</span></div>
+          <div class="t-occ">Harriett &amp; Dorothy Smith, Teacher (130); Andrew &amp; Gladys Hill, Farm Carter (131); Albert, Kathleen &amp; Kenneth Farmer (+2 closed) at <strong>Oakleigh</strong> (132).</div>
+          <div class="t-note">Moving west-to-east along the western Shelwick Green plots (`Dove` / `Apple Tree Cottage` &amp; `Oakleigh`, `SO 5278 4302` &ndash; `SO 5281 4302`).</div>
+        </div>
+
+        <div class="t-item" data-tags="green">
+          <div class="t-head"><span class="t-addr">Fairleigh, Shelwick</span><span class="t-sched">Page 12 &middot; Sched. 133</span></div>
+          <div class="t-occ">William Albert Scrivins (Electrician, S.W.S. Power Co. ARP Fire Squad), Nellie Scrivins (+1 closed).</div>
+          <div class="t-note"><strong>Fairleigh, Shelwick Green, HR1 3AW</strong> (`SO 52835 43002`) &mdash; next plot east of Oakleigh.</div>
+        </div>
+
+        <div class="t-item" data-tags="green">
+          <div class="t-head"><span class="t-addr">The Close, Shelwick Green</span><span class="t-sched">Page 12 &middot; Sched. 134</span></div>
+          <div class="t-occ">Samuel W. Pyne (G.W. Railway Carriage &amp; Wagon Dept.) &amp; Florence E. Pyne.</div>
+          <div class="t-note"><strong>The Close, Shelwick Green, HR1 3AW</strong> (`~SO 52880 43012`, adjoining RCHME #13, 150 yds E of Shelwick Court).</div>
+        </div>
+
+        <div class="t-item" data-tags="green">
+          <div class="t-head"><span class="t-addr">Green Farm, Shelwick Green</span><span class="t-sched">Page 12 &middot; Sched. 135</span></div>
+          <div class="t-occ">Percival G. Powell (Dairy Farmer), Thomas Lewis (Farm labourer) &amp; Ellen Lewis.</div>
+          <div class="t-note"><strong>Green Farm, Shelwick Green, HR1 3AW</strong> (`SO 52948 43016`, RCHME #14, 220 yds E of Shelwick Court).</div>
+        </div>
+
+        <div class="t-item" data-tags="green">
+          <div class="t-head"><span class="t-addr">Shelwick Green (Eastern Trio #1)</span><span class="t-sched">Page 12 &middot; Sched. 136</span></div>
+          <div class="t-occ">Albert W. Cotterell (Railway permanent way labourer) &amp; Rose Cotterell.</div>
+          <div class="t-note">First of the three historic cottages at the eastern end of Shelwick Green (`~SO 53020 42940`, RCHME #15).</div>
+        </div>
+
+        <div class="t-item preece-main" data-tags="preece green">
+          <div class="t-head"><span class="t-addr">do. [Shelwick Green] &mdash; EDWARD H. PREECE FAMILY</span><span class="t-sched">Page 12 &middot; Sched. 137</span></div>
+          <div class="t-occ"><strong>Edward H. Preece</strong> (b. 24 Oct 1885, Centre lathe turner), <strong>Florence A. B. [Burgoyne] Preece</strong> (b. 1 Jan 1900), <strong>Harry Preece</strong> (b. 31 Dec 1921, Clerk at Cider Factory), <strong>George Edward Preece</strong> (30 Jan 1924&ndash;2002, At school), plus the two closed lines identified from family records as <strong>Douglas Preece</strong> (1931&ndash;2014, age 8) and <strong>Patricia Florence Preece</strong> (1938&ndash;2022, age 1).</div>
+          <div class="t-note">Middle entry of the three east-end cottages facing Shelwick Green common &amp; Footpath HO15 (middle plot: today&rsquo;s <strong>Whitehouse Cottage, HR1 3AW</strong>, `SO 53044 42930`).</div>
+        </div>
+
+        <div class="t-item" data-tags="green">
+          <div class="t-head"><span class="t-addr">do. [Shelwick Green] (Eastern Trio #3)</span><span class="t-sched">Page 12 &middot; Sched. 138</span></div>
+          <div class="t-occ">Arthur Rock (Fitter&rsquo;s mate at Munition Factory), Jessie Rock (Nott), Marguerite Rock (Walters).</div>
+          <div class="t-note">Third cottage of the east-end cluster (today&rsquo;s <strong>The Thatchings</strong> / historic <em>Rose Cottage</em> pole, `~SO 53070 42920`, RCHME #16).</div>
+        </div>
+
+        <div class="t-item" data-tags="green">
+          <div class="t-head"><span class="t-addr">Court Farm, Shelwick (= Shelwick Court)</span><span class="t-sched">Page 12 &middot; Sched. 139</span></div>
+          <div class="t-occ">Alfred Orgee (b. 1866, Farmer), John L. Orgee (John Lloyd Orgee, b. 1895, Assistant Farmer), Agnes E. Fowler.</div>
+          <div class="t-note">Visited on the return walk out of the dead-end lane: Grade II* <strong>Shelwick Court, HR1 3AW</strong> (`SO 52744 43043`, purchased by A. Orgee in 1924).</div>
+        </div>
+
+        <div class="t-item" data-tags="shelwick">
+          <div class="t-head"><span class="t-addr">Bridge Villa, Shelwick</span><span class="t-sched">Page 12 &middot; Sched. 140</span></div>
+          <div class="t-occ">Ada H. Leighton, Mary E. Edwards (Green) (Tile dipper).</div>
+          <div class="t-note">Today <strong>Bridge House, Shelwick, HR1 3AN</strong> (`SO 52644 42941`), crossing the C1125 beside the Welsh Marches railway bridge.</div>
+        </div>
+
+        <div class="t-item" data-tags="shelwick">
+          <div class="t-head"><span class="t-addr">Merton Bungalow &amp; &lsquo;Wyoming&rsquo;, Shelwick</span><span class="t-sched">Page 12 &middot; Scheds. 141&ndash;142</span></div>
+          <div class="t-occ">Albert &amp; Ida Innes, Diesel Roller Driver H.C.C. (141); James E. Fitzjohn, Clerk Hereford Cathedral, &amp; Elsie I. Fitzjohn (142).</div>
+          <div class="t-note">Continuing west over the railway bridge along Shelwick Lane: <strong>Merton</strong> (`SO 52608 43037`) and <strong>Wyoming</strong> (`SO 52469 43092`), `HR1 3AL`.</div>
+        </div>
+
+        <div class="t-item" data-tags="shelwick">
+          <div class="t-head"><span class="t-addr">&lsquo;Oaklands&rsquo;, Shelwick (Main House)</span><span class="t-sched">Page 12 &middot; Sched. 143</span></div>
+          <div class="t-occ">George Bluck (b. 1863, Ret. Superintendent of Police), Jane Bluck, Thomas Bertram Ward.</div>
+          <div class="t-note"><strong>The Oaklands, Shelwick, HR1 3AL</strong> (`~SO 52510 43145`, RCHME Monument #9).</div>
+        </div>
+
+        <div class="t-item preece-oak" data-tags="preece shelwick">
+          <div class="t-head"><span class="t-addr">Oaklands, Shelwick &mdash; EDWARD &amp; MAUD G. PREECE</span><span class="t-sched">Page 12 &middot; Sched. 144</span></div>
+          <div class="t-occ">Frederick &amp; Doris Smith (ROF Shell Inspector); <strong>Edward Preece</strong> (b. 15 Feb 1908, Carpenters labourer) &amp; <strong>Maud G. Preece</strong> (b. 5 Sep 1907) + 1 closed record.</div>
+          <div class="t-note">First tenement of the brick-refaced double cottage 20 yards SE of The Oaklands (`~SO 52522 43132`, RCHME Monument #10; Second tenement = Sched. 145, Beatrice Edwards &amp; Elsie Watkins).</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Original Register Pages for Reference -->
+    <section class="card">
+      <h2>Full Original Register Scans</h2>
+      <div class="grid-2" style="margin-bottom:0;">
+        <figure class="media-fig">
+          <img src="./tna_r39_5157_5157e_011.jpg" alt="Original full scan of 1939 Register Page 11 (TNA R39/5157/5157E/011, Schedules 118-132)" data-zoomable loading="lazy">
+          <figcaption>
+            <span>Page 11 (Schedules 118&ndash;132)</span>
+            <span class="zoom-hint">Tap to zoom</span>
+          </figcaption>
+        </figure>
+        <figure class="media-fig">
+          <img src="./tna_r39_5157_5157e_012.jpg" alt="Original full scan of 1939 Register Page 12 (TNA R39/5157/5157E/012, Schedules 133-145)" data-zoomable loading="lazy">
+          <figcaption>
+            <span>Page 12 (Schedules 133&ndash;145)</span>
+            <span class="zoom-hint">Tap to zoom</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Shelwick &amp; Shelwick Green Family History Study &middot; <a href="./index.html">Locations &amp; Maps</a> &middot; <a href="./cricket-1933.html">1933 Cricket Photo</a>
+  </footer>
+
+  <nav class="mobile-tabbar" aria-label="Mobile navigation">
+    <a href="./index.html">
+      <span class="tab-icon">&#x1F4CD;</span>
+      <span>Locations</span>
+    </a>
+    <a href="./register-1939.html" class="active">
+      <span class="tab-icon">&#x1F4DC;</span>
+      <span>1939 Register</span>
+    </a>
+    <a href="./cricket-1933.html">
+      <span class="tab-icon">&#x1F3CF;</span>
+      <span>1933 Cricket</span>
+    </a>
+  </nav>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image zoom view">
+    <button type="button" id="lightbox-close" class="lightbox-close">Close &times;</button>
+    <img id="lightbox-img" src="" alt="">
+    <div id="lightbox-cap" class="lightbox-caption"></div>
+  </div>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>
