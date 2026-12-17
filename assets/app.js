@@ -111,7 +111,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     const map = L.map(mapEl, {
-      center: [52.071, -2.703],
+      center: [52.070, -2.703],
       zoom: 13,
       layers: [osm],
       scrollWheelZoom: false
@@ -129,11 +129,8 @@ document.addEventListener('DOMContentLoaded', () => {
       iconAnchor: [size / 2, size / 2]
     });
 
-    const mPreece137 = L.marker([52.08272, -2.68665], { icon: makeDot('#b91c1c', 20) }).addTo(map)
-      .bindPopup('<strong>Schedule 137: Edward H. Preece Family</strong><br>Eastern Shelwick Green cottage cluster (middle plot: <em>Whitehouse Cottage</em>, HR1 3AW)<br><code>SO 53044 42930</code> &middot; 1933 Cricket Green immediately outside.');
-
-    const mPreece144 = L.marker([52.08450, -2.69429], { icon: makeDot('#6d28d9', 18) }).addTo(map)
-      .bindPopup('<strong>Schedule 144: Edward &amp; Maud G. Preece</strong><br>Adjoining tenement at <em>The Oaklands</em>, Shelwick (HR1 3AL)<br><code>SO 52522 43132</code> (RCHME Monument #10)');
+    const mPreece137 = L.marker([52.08272, -2.68665], { icon: makeDot('#b91c1c', 22) }).addTo(map)
+      .bindPopup('<strong>Preece Family Residence (Schedule 137)</strong><br>Eastern Shelwick Green cottage cluster (middle plot: <em>Whitehouse Cottage</em>, HR1 3AW)<br><code>SO 53044 42930</code> &middot; 1933 Cricket Green immediately outside.<br><a href="https://www.google.com/maps/search/?api=1&query=52.08272,-2.68665" target="_blank" rel="noopener">Open in Google Maps &rarr;</a>');
 
     const landmarks = [
       { pos: [52.0543, -2.7160], col: '#1e293b', html: '<strong>Hereford Cathedral &amp; City Centre</strong><br>2.4 miles (3.9 km) SSW of Shelwick Green.' },
@@ -151,7 +148,6 @@ document.addEventListener('DOMContentLoaded', () => {
     ];
     landmarks.forEach(l => L.marker(l.pos, { icon: makeDot(l.col, 13) }).addTo(map).bindPopup(l.html));
 
-    // Walking route polyline (Page 11 entry -> Page 12)
     const routeCoords = [
       [52.08188, -2.69231],
       [52.08305, -2.69055],
@@ -168,22 +164,18 @@ document.addEventListener('DOMContentLoaded', () => {
     ];
     L.polyline(routeCoords, { color: '#1d4ed8', weight: 3, dashArray: '6,6', opacity: 0.8 }).addTo(map);
 
-    // Quick-jump preset buttons for easy 1-tap phone navigation
     document.querySelectorAll('[data-map-jump]').forEach(btn => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('[data-map-jump]').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         const target = btn.getAttribute('data-map-jump');
         if (target === 'overview') {
-          map.flyTo([52.070, -2.704], 13, { duration: 0.8 });
+          map.flyTo([52.070, -2.703], 13, { duration: 0.8 });
         } else if (target === 'preece137') {
           map.flyTo([52.08285, -2.6868], 17, { duration: 0.8 });
           setTimeout(() => mPreece137.openPopup(), 850);
-        } else if (target === 'preece144') {
-          map.flyTo([52.0844, -2.6944], 17, { duration: 0.8 });
-          setTimeout(() => mPreece144.openPopup(), 850);
         } else if (target === 'route') {
-          map.flyTo([52.0835, -2.6906], 15, { duration: 0.8 });
+          map.flyTo([52.0834, -2.6898], 15, { duration: 0.8 });
         }
       });
     });
